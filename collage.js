@@ -50,7 +50,7 @@ const photos = [
 
   ['./assets/grid/grid-artwork.webp', 16 / 9, './assets/grid/grid-artwork.mp4'],
   ['./assets/grid/grid-ad-post-11.webp', 1],
-  ['./assets/grid/grid-type-potential.webp', 16 / 9, './assets/grid/grid-type-potential.mp4'],
+  ['./assets/grid/grid-type-potential-billboard.webp', 16 / 9, './assets/grid/grid-type-potential.mp4'],
   ['./assets/grid/grid-monotype-blue-cap.webp', 1.8],
   ['./assets/grid/grid-vextor-watch-movement.webp', 1.25],
   ['./assets/grid/grid-idea-my-colorful-world.webp', 1.8],
