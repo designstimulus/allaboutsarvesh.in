@@ -259,7 +259,7 @@
     const chapterClip = document.querySelector('#chapter-clip');
     const chapterSource = chapterClip.querySelector('source');
     const chapterStatus = document.querySelector('.connect-motion__status');
-    const mediaPath = '../../assets/video/monotype-connect-pro/';
+    const mediaPath = new URL('.', chapterSource.src);
     let selectedChapter = chapters.querySelector('[aria-pressed="true"]');
 
     chapters.addEventListener('click', event => {
@@ -274,8 +274,8 @@
         const { chapter } = button.dataset;
         const title = button.querySelector('strong').textContent;
         chapterClip.pause();
-        chapterClip.poster = mediaPath + chapter + '.webp';
-        chapterSource.src = mediaPath + 'chapter-' + chapter + '.mp4';
+        chapterClip.poster = new URL(chapter + '.webp', mediaPath).href;
+        chapterSource.src = new URL('chapter-' + chapter + '.mp4', mediaPath).href;
         chapterClip.setAttribute('aria-label', 'Silent clip: ' + title);
         chapterStatus.textContent = 'Selected scene: ' + title;
         chapterClip.load();
