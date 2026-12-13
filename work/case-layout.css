@@ -155,8 +155,6 @@
   object-position: var(--preview-x, 50%) 50%;
 }
 
-.study-pagination__art--square img { object-fit: contain; }
-
 .study-pagination__copy {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -241,19 +239,6 @@
 
 @media (max-width: 640px) {
   .study-pagination__choices { grid-template-columns: minmax(0, 1fr); }
-
-  .study-pagination__link {
-    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
-    grid-template-rows: auto;
-    min-height: 96px;
-  }
-
-  .study-pagination__art {
-    aspect-ratio: 1;
-    align-self: center;
-    margin: 6px 0 6px 6px;
-    border-radius: 9px;
-  }
 
   .study-pagination__copy { gap: 4px 8px; }
   .study-pagination__link .portfolio-icon { width: 28px; height: 28px; }
