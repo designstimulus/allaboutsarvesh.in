@@ -1,0 +1,106 @@
+/* Project-specific additions to the portfolio's shared mini-study styles. */
+.pairing-study { --pairing-accent: #a70054; }
+
+.pairing-study :is(a, button, summary, video):focus-visible {
+  outline: 2px solid var(--pairing-accent);
+  outline-offset: 4px;
+}
+.pairing-cover__art { aspect-ratio: 16 / 9; }
+.pairing-cover .mini-study__lede { border-left-color: var(--pairing-accent); }
+
+.pairing-section {
+  margin-top: clamp(28px, 4vw, 56px);
+  scroll-margin-top: 24px;
+}
+.pairing-media {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--study-line);
+}
+.pairing-film { background: #111; }
+.pairing-summary { margin-top: 15px; }
+.pairing-summary p { max-width: 68ch; padding-bottom: 14px; }
+
+.pairing-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.15fr);
+  align-items: start;
+  gap: 18px clamp(22px, 4vw, 56px);
+}
+.pairing-board:has(.pairing-board__controls[hidden]) { grid-template-columns: minmax(0, 1fr); }
+.pairing-board__controls {
+  padding: 0;
+  margin: 0;
+  border-bottom: 1px solid var(--study-line);
+  list-style: none;
+}
+.pairing-board__controls li { border-top: 1px solid var(--study-line); }
+.pairing-board__controls button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: transparent;
+  color: inherit;
+  font: 600 15px/1.25 Arial, Helvetica, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color .18s ease;
+}
+.pairing-board__controls button span {
+  font: 500 12px/1 ui-monospace, monospace;
+  color: #5d5047;
+}
+.pairing-board__controls button:hover { background: #f5f4ef; }
+.pairing-board__controls button[aria-pressed="true"] {
+  background: #faf0f5;
+  border-left-color: var(--pairing-accent);
+}
+.beat { margin: 0; }
+.beat + .beat { margin-top: 24px; }
+.beat[hidden] { display: none; }
+.pairing-board:has(.pairing-board__controls:not([hidden])) .beat { margin-top: 0; }
+.beat p {
+  max-width: 65ch;
+  margin: 12px 0 0;
+  color: var(--ink-muted, #4c423b);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.pairing-visually-hidden {
+  position: absolute;
+  overflow: hidden;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  white-space: nowrap;
+}
+.pairing-motion h3 { margin: 0; font-size: 14px; font-weight: 600; }
+.pairing-study .pairing-motion .pairing-media { object-fit: contain; }
+.pairing-rollout { margin-bottom: 0; }
+@media (max-width: 720px) {
+  .pairing-board { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 500px) {
+  .pairing-board__controls button { min-height: 44px; padding-block: 9px; }
+  .pairing-cover__art { border-radius: 8px; }
+  .pairing-study .pairing-motion { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pairing-cover .mini-study__campaign-opening { animation: pairing-enter .56s ease-out both; }
+  @keyframes pairing-enter {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pairing-board__controls button { transition: none; }
+}
+

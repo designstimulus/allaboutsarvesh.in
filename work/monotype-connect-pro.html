@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en" data-type="service">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sarvesh Bane’s Monotype Connect Pro launch campaign, from the campaign visual language to the product film and cross-channel rollout.">
+  <title>Monotype Connect Pro — Sarvesh Bane</title>
+  <link rel="stylesheet" href="../shared/style.css?v=shared-body-copy">
+  <link rel="stylesheet" href="../shared/case-study.css?v=shared-body-copy">
+  <style>
+    .connect-study { --chapter-space: clamp(32px, 4.8vw, 68px); --connect-blue: #2858a3; }
+    .connect-study :is(h1, h2, h3, p, figure) { margin: 0; }
+    .connect-study a:focus-visible, .connect-study button:focus-visible { outline: 2px solid var(--connect-blue); outline-offset: 4px; }
+    .connect-cover { padding: clamp(34px, 5vw, 72px) 0 clamp(32px, 5vw, 64px); }
+    .connect-cover__copy { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: end; gap: 22px 8%; margin-bottom: clamp(24px, 4vw, 48px); }
+    .connect-study .connect-kicker { margin-bottom: 13px; color: var(--ink-muted); font: 500 .75rem/1.4 ui-monospace, monospace; }
+    .connect-study .connect-title { font-size: clamp(53px, 8.2vw, 120px); line-height: .94; letter-spacing: -.076em; }
+    .connect-title span { display: block; }
+    .connect-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; }
+    .connect-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: .875rem; font-weight: 700; text-underline-offset: 5px; }
+    .connect-link:hover { text-decoration: underline; }
+    .connect-cover__art { overflow: hidden; border-radius: 8px; background: #0f1115; }
+    .connect-cover__art img { display: block; width: 100%; height: auto; }
+    .connect-brief { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 8%; margin: 0 0 var(--chapter-space); padding: 0; }
+    .connect-brief > div { border-top: 1px solid var(--study-line); padding-top: 18px; }
+    .connect-brief dt { margin-bottom: 9px; font-size: .875rem; font-weight: 700; }
+    .connect-brief dd { margin: 0; max-width: 56ch; color: var(--ink-muted); }
+    .connect-section { border-top: 1px solid var(--study-line); padding-top: clamp(22px, 3.5vw, 46px); margin-bottom: var(--chapter-space); scroll-margin-top: 24px; }
+    .connect-section:last-child { margin-bottom: 0; }
+    .connect-opening { display: grid; grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr); gap: 18px clamp(18px, 3vw, 42px); align-items: end; background: #10131a; color: #f6f8fc; padding: clamp(12px, 2.6vw, 34px); border-radius: 10px; }
+    .connect-opening h3 { margin: 0 0 10px; font-size: .85rem; font-weight: 600; }
+    .connect-media { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 6px; background: #0f1115; }
+    .connect-media--chapter { background: #15171a; }
+    .connect-motion { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 2fr); gap: 20px clamp(22px, 4vw, 54px); align-items: start; }
+    .connect-chapters { margin: 0; padding: 0; list-style: none; border-bottom: 1px solid var(--study-line); }
+    .connect-chapters li { border-top: 1px solid var(--study-line); }
+    .connect-chapters button { width: 100%; text-align: left; display: block; font: inherit; color: var(--ink); padding: 14px 12px; border: 0; background: transparent; cursor: pointer; border-left: 3px solid transparent; }
+    .connect-chapters button[aria-pressed="true"] { border-left-color: var(--connect-blue); background: #edf3fc; }
+    .connect-chapters button:hover { background: #f1f5fa; }
+    .connect-chapters strong, .connect-chapters span { display: block; }
+    .connect-chapters strong { font-size: 1rem; margin-bottom: 3px; }
+    .connect-chapters span { font-size: .875rem; color: var(--ink-muted); }
+    .connect-study .connect-motion__status { margin-top: 10px; color: var(--ink-muted); font-size: .875rem; }
+    .connect-rollout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 8%; margin: 0; }
+    .connect-rollout div { padding: 13px 0 17px; border-top: 1px solid var(--study-line); }
+    .connect-rollout dt { margin-bottom: 3px; font-weight: 700; }
+    .connect-rollout dd { margin: 0; color: var(--ink-muted); }
+    .connect-film__foot { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 8px 18px; margin-top: 10px; }
+    .connect-film__foot p { color: var(--ink-muted); font-size: .875rem; max-width: 65ch; }
+    @media (prefers-reduced-motion: no-preference) {
+      .connect-cover__copy { animation: connect-enter .65s cubic-bezier(.22, 1, .36, 1) both; }
+      .connect-cover__art img { animation: connect-art-enter .95s cubic-bezier(.22, 1, .36, 1) both; }
+      .connect-media.is-switching { animation: connect-change .25s ease-out both; }
+    }
+    @keyframes connect-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes connect-art-enter { from { transform: scale(1.04); } to { transform: scale(1); } }
+    @keyframes connect-change { from { opacity: .72; } to { opacity: 1; } }
+    @media (max-width: 760px) {
+      .connect-cover__copy, .connect-motion { grid-template-columns: minmax(0, 1fr); }
+      .connect-opening { grid-template-columns: minmax(0, 1fr); }
+      .connect-opening__board { width: min(100%, 300px); }
+    }
+    @media (max-width: 560px) {
+      .connect-brief, .connect-rollout { grid-template-columns: minmax(0, 1fr); }
+      .connect-study .connect-title { font-size: clamp(46px, 11vw, 61px); }
+    }
+  </style>
+  <link rel="stylesheet" href="./case-layout.css?v=hover-states">
+</head>
+<body class="mini-study connect-study" id="top">
+  <a class="study-skip" href="#study-title">Skip to case study</a>
+  <main class="mini-study__inner">
+    <nav class="mini-study__nav" aria-label="Portfolio">
+      <a href="../index.html#work"><span class="portfolio-icon portfolio-icon--back" aria-hidden="true"></span> All work</a>
+      <a href="../index.html">Sarvesh Bane</a>
+    </nav>
+    <article aria-labelledby="study-title">
+      <header class="connect-cover" data-enter>
+        <div class="connect-cover__copy">
+          <div>
+            <p class="connect-kicker">Monotype · Product launch</p>
+            <h1 class="connect-title" id="study-title" tabindex="-1">Monotype <span>Connect Pro</span></h1>
+          </div>
+          <p class="mini-study__lede">I set the visual and motion direction for the Connect Pro launch, following a designer’s workflow from finding a typeface to checking its license.</p>
+        </div>
+        <nav class="study-chapters" aria-label="On this page">
+          <ul role="list">
+            <li><a href="#project-overview">Overview</a></li>
+            <li><a href="#workflow-title">Design workflow</a></li>
+            <li><a href="#rollout-title">Campaign rollout</a></li>
+            <li><a href="#film-title">Launch film</a></li>
+          </ul>
+        </nav>
+        <figure class="connect-cover__art">
+          <img src="../shared/assets/video/monotype-connect-pro/campaign-art.webp" width="1440" height="810" fetchpriority="high"
+            alt="A mosaic of type specimens from the launch film, including ITC Avant Garde Gothic, Svatantra, and Retro Star">
+        </figure>
+      </header>
+
+      <dl class="connect-brief" id="project-overview" tabindex="-1">
+        <div>
+          <dt>Brief</dt>
+          <dd>Finding a typeface and confirming its license can interrupt the work. The launch had to show existing and prospective customers how one Connect Pro subscription brings font discovery, licensing and team workflows together.</dd>
+        </div>
+        <div>
+          <dt>My role</dt>
+          <dd>I developed the campaign imagery and motion direction. I carried the same visual language through social posts, press images and updated sales materials.</dd>
+        </div>
+      </dl>
+
+      <section class="connect-section" aria-labelledby="opening-title">
+        <div class="study-section-intro">
+          <h2 id="opening-title">Fonts find their place</h2>
+          <p>Lettered folders scatter and then snap into rows. As the camera pulls back, the rows become a library. That sequence shows what the product organizes before the film names it.</p>
+        </div>
+        <div class="connect-opening">
+          <div>
+            <h3>Finished opening</h3>
+            <video class="connect-media" id="opening-clip" controls muted playsinline preload="none"
+              poster="../shared/assets/video/monotype-connect-pro/opening-poster.webp" width="1280" height="720"
+              aria-label="Silent opening animation showing scattered font folders collecting into a library">
+              <source src="../shared/assets/video/monotype-connect-pro/opening.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figure class="connect-opening__board">
+            <h3>Storyboard frame</h3>
+            <img class="connect-media" src="../shared/assets/video/monotype-connect-pro/storyboard.webp" width="1008" height="567" loading="lazy"
+              alt="Storyboard showing brightly colored font folders moving into an All fonts window">
+          </figure>
+        </div>
+      </section>
+
+      <section class="connect-section" aria-labelledby="workflow-title">
+        <div class="study-section-intro">
+          <h2 id="workflow-title" tabindex="-1">From discovery to production</h2>
+          <p>Choose a scene to see how the film moves from expressive type to the steps designers take in Connect Pro.</p>
+        </div>
+        <div class="connect-motion">
+          <ul class="connect-chapters" aria-label="Film chapters">
+            <li><button type="button" data-chapter="search" aria-controls="chapter-clip" aria-pressed="true"><strong>Find a typeface</strong><span>A wall of specimens gives way to a single search field.</span></button></li>
+            <li><button type="button" data-chapter="sync" aria-controls="chapter-clip" aria-pressed="false"><strong>Sync it into the work</strong><span>A cursor click carries the font into the designer’s tools.</span></button></li>
+            <li><button type="button" data-chapter="licenses" aria-controls="chapter-clip" aria-pressed="false"><strong>Check permissions and licenses</strong><span>A checklist brings the decisions behind production into view.</span></button></li>
+          </ul>
+          <div>
+            <video class="connect-media connect-media--chapter" id="chapter-clip" controls muted playsinline preload="none"
+              poster="../shared/assets/video/monotype-connect-pro/search.webp" width="1280" height="720" aria-label="Silent clip: Find a typeface">
+              <source src="../shared/assets/video/monotype-connect-pro/chapter-search.mp4" type="video/mp4">
+            </video>
+            <p class="connect-motion__status" role="status">Selected scene: Find a typeface</p>
+          </div>
+        </div>
+        <noscript><p>All three scenes are available in the full launch film below.</p></noscript>
+      </section>
+
+      <section class="connect-section" aria-labelledby="rollout-title">
+        <div class="study-section-intro">
+          <h2 id="rollout-title" tabindex="-1">One campaign across channels</h2>
+          <p>Social posts introduced the launch, press images illustrated the story, and sales materials explained the product in more detail.</p>
+        </div>
+        <dl class="connect-rollout">
+          <div><dt>Campaign imagery</dt><dd>Key artwork used across the launch.</dd></div>
+          <div><dt>Launch motion</dt><dd>An illustrated workflow that shows how the product fits into a designer’s day.</dd></div>
+          <div><dt>Social posts</dt><dd>Static campaign artwork for social and digital placements.</dd></div>
+          <div><dt>Press images</dt><dd>Campaign images for the launch announcement and press coverage.</dd></div>
+          <div><dt>Sales materials</dt><dd>Updated one-pagers that explain what the subscription includes.</dd></div>
+          <div><dt>Shared design rules</dt><dd>A consistent treatment of type and imagery across the campaign.</dd></div>
+        </dl>
+      </section>
+
+      <section class="connect-section" id="launch-film" aria-labelledby="film-title">
+        <div class="study-section-intro">
+          <h2 id="film-title" tabindex="-1">The launch film</h2>
+          <p>The complete one-minute film for Monotype Connect Pro.</p>
+        </div>
+        <video class="connect-media" controls playsinline preload="none"
+          poster="../shared/assets/video/monotype-connect-pro/poster.webp" width="1920" height="1080"
+          aria-label="Monotype Connect Pro launch film" aria-describedby="film-note">
+          <source src="../shared/assets/video/monotype-connect-pro/monotype-connect-pro.mp4" type="video/mp4">
+          <a href="../shared/assets/video/monotype-connect-pro/monotype-connect-pro.mp4">Open the launch film</a>
+        </video>
+        <div class="connect-film__foot">
+          <p id="film-note">The film cites 250,000+ fonts. Monotype’s current product page lists 400,000+ for Connect Pro.</p>
+          <div class="connect-actions">
+            <a class="connect-link" href="https://www.monotype.com/products/monotype-connect">Explore Monotype Connect <span class="portfolio-icon portfolio-icon--external" aria-hidden="true"></span></a>
+            <a class="connect-link" href="../index.html#grid">Browse the artwork grid <span class="portfolio-icon portfolio-icon--grid" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="study-footer">
+    <div class="study-footer__inner mini-study__inner">
+      <nav class="study-pagination" aria-labelledby="study-pagination-title">
+        <div class="study-pagination__header">
+          <h2 id="study-pagination-title">Explore more <em>work.</em></h2>
+          <a class="portfolio-button portfolio-button--primary portfolio-button--round" href="../index.html#work"><span class="portfolio-icon portfolio-icon--grid" aria-hidden="true"></span> All case studies</a>
+        </div>
+        <ul class="study-pagination__choices" role="list">
+          <li>
+            <a class="study-pagination__link" href="./static-ad-production.html" rel="next">
+              <span class="study-pagination__art study-pagination__art--square" style="--preview-surface: #d8dadd">
+                <img src="../shared/assets/selected-work/static-ad/cover.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async">
+              </span>
+              <span class="study-pagination__copy">
+                <span class="study-pagination__label">Next case study</span>
+                <span class="study-pagination__title">Static ad production system</span>
+                <span class="portfolio-icon portfolio-icon--forward" aria-hidden="true"></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="study-pagination__link" href="./static-graphic-rights.html">
+              <span class="study-pagination__art" style="--preview-x: 92%">
+                <img src="../shared/assets/selected-work/static-graphic-rights/type-collection-hero.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="study-pagination__copy">
+                <span class="study-pagination__label">Related case study</span>
+                <span class="study-pagination__title">Static Graphic Rights</span>
+                <span class="portfolio-icon portfolio-icon--forward" aria-hidden="true"></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div class="study-footer__bottom">
+        <span>Sarvesh Bane</span>
+        <a class="portfolio-button portfolio-button--quiet" href="#top">Back to top <span class="portfolio-icon portfolio-icon--up" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const openingClip = document.querySelector('#opening-clip');
+
+    if ('IntersectionObserver' in window) {
+      let previewStarted = false;
+      let previewPlaying = false;
+      new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting && !reducedMotion.matches && !previewStarted && openingClip.currentTime === 0) {
+          previewStarted = true;
+          previewPlaying = true;
+          openingClip.play().catch(() => { previewPlaying = false; });
+        } else if (!entry.isIntersecting && previewPlaying) {
+          openingClip.pause();
+          previewPlaying = false;
+        }
+      }, { threshold: 0.6 }).observe(openingClip);
+
+      openingClip.addEventListener('ended', () => { previewPlaying = false; });
+      reducedMotion.addEventListener('change', () => {
+        if (reducedMotion.matches && previewPlaying) {
+          openingClip.pause();
+          previewPlaying = false;
+        }
+      });
+    }
+
+    const chapters = document.querySelector('.connect-chapters');
+    const chapterClip = document.querySelector('#chapter-clip');
+    const chapterSource = chapterClip.querySelector('source');
+    const chapterStatus = document.querySelector('.connect-motion__status');
+    const mediaPath = '../../assets/video/monotype-connect-pro/';
+    let selectedChapter = chapters.querySelector('[aria-pressed="true"]');
+
+    chapters.addEventListener('click', event => {
+      const button = event.target.closest('[data-chapter]');
+      if (!button) return;
+
+      if (button !== selectedChapter) {
+        selectedChapter.setAttribute('aria-pressed', 'false');
+        button.setAttribute('aria-pressed', 'true');
+        selectedChapter = button;
+
+        const { chapter } = button.dataset;
+        const title = button.querySelector('strong').textContent;
+        chapterClip.pause();
+        chapterClip.poster = mediaPath + chapter + '.webp';
+        chapterSource.src = mediaPath + 'chapter-' + chapter + '.mp4';
+        chapterClip.setAttribute('aria-label', 'Silent clip: ' + title);
+        chapterStatus.textContent = 'Selected scene: ' + title;
+        chapterClip.load();
+        chapterClip.classList.remove('is-switching');
+        requestAnimationFrame(() => chapterClip.classList.add('is-switching'));
+      }
+
+      if (!reducedMotion.matches) chapterClip.play().catch(() => {});
+    });
+  </script>
+</body>
+</html>

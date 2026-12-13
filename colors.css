@@ -1,0 +1,13 @@
+:root {
+  --paper: #f7f5f0;
+  --ink: #263238;
+  --muted: #4f5b62;
+  --ink-muted: var(--muted);
+  --pill: #ebece6;
+  --rule: #cdd3d1;
+  --accent: #3f5865;
+  --accent-hover: #304752;
+  --accent-tint: #e8edeb;
+  --accent-light: #b2c3c9;
+  --contact-surface: #dfe7e9;
+}

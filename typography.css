@@ -1,0 +1,22 @@
+@font-face {
+  font-family: Inter;
+  src: url("./assets/fonts/inter-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Italiana;
+  src: url("./assets/fonts/italiana.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --font-reading: Inter, system-ui, sans-serif;
+  --font-display: Italiana, "Bodoni MT", Didot, Georgia, serif;
+}
+
+body {
+  font-family: var(--font-reading);
+}
