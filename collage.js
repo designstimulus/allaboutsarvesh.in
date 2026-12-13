@@ -16,7 +16,7 @@ const photos = [
   ['./assets/grid/grid-monotype-more-choice.webp', 16 / 9],
   ['./assets/grid/grid-upload-a-photo.webp', 1],
 
-  ['./assets/grid/grid-monotype-exhibition-stand.webp', 3 / 4],
+  null,
   ['./assets/grid/grid-monotype-welcome-booth.webp', 3 / 4],
   ['./assets/grid/grid-monotype-tech-talks.webp', 1280 / 855],
   null,
