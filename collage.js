@@ -9,7 +9,7 @@ const photos = [
   ['./shared/assets/selected-work/creative-characters-title.webp', 1, './shared/assets/video/creative-characters-opener.mp4'],
 
   ['./shared/assets/selected-work/accessibility-webinar.webp', 1],
-  ['./shared/assets/selected-work/graffica-marca.webp', 0.754],
+  ['./shared/assets/video/creative-characters-ximena-collage.jpg', 1, './shared/assets/video/creative-characters-ximena-collage.mp4'],
   ['./shared/assets/home-grid/calling-all-type-billboard.webp', 1.8],
   ['./shared/assets/home-grid/monotype-saas/font-licensing.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/font-licensing.mp4'],
   ['./shared/assets/video/what-the-fonts/see-the-matches.webp', 1],
