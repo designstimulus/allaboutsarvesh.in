@@ -27,7 +27,7 @@ const photos = [
   ['./assets/grid/grid-gotham-poster-wall.webp', 1.778],
   ['./assets/grid/grid-french-market-ad.webp', 1],
   ['./assets/grid/grid-find-fonts-faster.webp', 16 / 9, './assets/grid/grid-find-fonts-faster.mp4'],
-  ['./assets/grid/grid-vextor-technical-visuals.webp', 1.8],
+  ['./assets/grid/grid-monotype-type-collection.webp', 16 / 9],
   ['./assets/grid/grid-vextor-watch-dial.webp', 1.25],
   ['./assets/grid/grid-gotham-t-shirt.webp', 1.778],
   ['./assets/grid/grid-word-reveal.webp', 1, './assets/grid/grid-word-reveal.mp4'],
@@ -165,6 +165,7 @@ let gridReadyForVideo = false;
 let gridRevealing = false;
 let driftFrame = 0;
 let pendingClipStart = 0;
+const maxPlayingClips = 2;
 
 function requestDrift() {
   if (!driftFrame && gridVisible && !gridRevealing && !paused && allowMotion.matches) {
@@ -177,8 +178,8 @@ function drift(now) {
   if (!gridVisible || gridRevealing || paused || !allowMotion.matches) return;
   const time = now / 1000;
   lanes.forEach((lane, index) => {
-    lane.style.setProperty('--drift-x', `${Math.sin(time * .16 + index * .72) * 3}px`);
-    lane.style.setProperty('--drift-y', `${Math.cos(time * .22 + index * .72) * 5}px`);
+    lane.style.setProperty('--drift-x', `${Math.sin(time * .22 + index * .72) * 12}px`);
+    lane.style.setProperty('--drift-y', `${Math.cos(time * .31 + index * .72) * 18}px`);
   });
   requestDrift();
 }
@@ -186,24 +187,28 @@ function drift(now) {
 function syncGridClips() {
   clearTimeout(pendingClipStart);
   const selected = gridReadyForVideo && !gridRevealing && allowMotion.matches
-    ? visibleGridClips.values().next().value
-    : null;
+    ? [...visibleGridClips].slice(0, maxPlayingClips)
+    : [];
+  const canPlay = !paused && !document.hidden;
   for (const clip of gridClips) {
-    if (clip === selected || !clip.hasAttribute('src')) continue;
+    if (!clip.hasAttribute('src')) continue;
+    if (selected.includes(clip)) {
+      if (!canPlay) clip.pause();
+      continue;
+    }
     clip.classList.remove('has-playing-video');
     clip.removeAttribute('src');
     clip.load();
   }
 
-  if (!selected?.paused || paused || document.hidden) {
-    if (selected && (paused || document.hidden)) selected.pause();
-    return;
-  }
-
+  const clipsToStart = canPlay ? selected.filter(clip => clip.paused) : [];
+  if (!clipsToStart.length) return;
   // Let scrolling settle before fetching newly visible video.
   pendingClipStart = setTimeout(() => {
-    if (!selected.hasAttribute('src')) selected.src = selected.dataset.src;
-    selected.play().catch(() => {});
+    for (const clip of clipsToStart) {
+      if (!clip.hasAttribute('src')) clip.src = clip.dataset.src;
+      clip.play().catch(() => {});
+    }
   }, 180);
 }
 
