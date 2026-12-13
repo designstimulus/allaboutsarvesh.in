@@ -312,7 +312,7 @@
 }
 
 .case-deck .case-card__open {
-  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr) minmax(var(--case-info-height, 0px), auto);
   border: 1px solid var(--rule);
   color: var(--ink);
   box-shadow: 0 6px 16px rgb(24 35 50 / .07);
@@ -361,7 +361,7 @@
 }
 
 .case-deck .case-card__info {
-  grid-template-rows: repeat(3, auto);
+  grid-template-rows: auto minmax(min-content, 1fr) auto;
   gap: 8px;
   padding: clamp(15px, 1.45vw, 22px);
 }
@@ -375,6 +375,7 @@
 }
 
 .case-deck .case-card__contribution {
+  align-self: start;
   max-width: 46ch;
   margin: 0;
   color: var(--ink-muted);

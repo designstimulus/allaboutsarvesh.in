@@ -5,6 +5,7 @@ const next = controls.querySelector('.case-gallery-controls__next');
 const position = controls.querySelector('.case-gallery-controls__position');
 const openingCard = deck.firstElementChild;
 const moreCard = deck.querySelector('.case-card--more');
+const cardPanels = [...deck.querySelectorAll('.case-card__info')];
 const projectCount = deck.children.length - 1;
 const coverMotion = window.matchMedia('(prefers-reduced-motion: no-preference)');
 let currentCard = openingCard;
@@ -127,6 +128,25 @@ for (const card of deck.querySelectorAll('.case-card:not(.case-card--more)')) {
   });
 }
 
+function equalizeCardPanels() {
+  const heights = cardPanels.map(panel => {
+    const { paddingBlockStart, paddingBlockEnd, rowGap } = getComputedStyle(panel);
+    const items = [...panel.children];
+    const contentHeight = items.reduce((sum, item) => sum + item.getBoundingClientRect().height, 0);
+    return contentHeight + parseFloat(paddingBlockStart) + parseFloat(paddingBlockEnd) +
+      parseFloat(rowGap) * (items.length - 1);
+  });
+  const panelHeight = `${Math.ceil(Math.max(...heights))}px`;
+  if (deck.style.getPropertyValue('--case-info-height') !== panelHeight) {
+    deck.style.setProperty('--case-info-height', panelHeight);
+  }
+}
+
+const panelObserver = new ResizeObserver(equalizeCardPanels);
+for (const panel of cardPanels) {
+  for (const item of panel.children) panelObserver.observe(item);
+}
+equalizeCardPanels();
 controls.hidden = false;
 browse(openingCard);
 
