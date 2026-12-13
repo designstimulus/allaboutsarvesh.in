@@ -1,82 +1,82 @@
 const photos = [
   // Tiles are arranged left to right across seven lanes.
-  ['./shared/assets/selected-work/gotham-billboard.webp', 1.778],
-  ['./shared/assets/video/what-the-fonts/introduce-the-tool.webp', 1],
-  ['./shared/assets/video/monotype-motion/ui-focus.jpg', 16 / 9, './shared/assets/video/monotype-motion/ui-focus.mp4'],
-  ['./shared/assets/home-grid/monotype-saas/typetester-ai.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/typetester-ai.mp4'],
-  ['./shared/assets/home-grid/monotype-saas/monotype-connect-pro.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/monotype-connect-pro.mp4'],
-  ['./shared/assets/home-grid/monotype-connect-graphic-rights.webp', 16 / 9],
-  ['./shared/assets/selected-work/creative-characters-title.webp', 1, './shared/assets/video/creative-characters-opener.mp4'],
+  ['./assets/grid/grid-gotham-billboard.webp', 1.778],
+  ['./assets/grid/grid-introduce-the-tool.webp', 1],
+  ['./assets/grid/grid-ui-focus.webp', 16 / 9, './assets/grid/grid-ui-focus.mp4'],
+  ['./assets/grid/grid-typetester-ai.webp', 16 / 9, './assets/grid/grid-typetester-ai.mp4'],
+  ['./assets/grid/grid-monotype-connect-pro.webp', 16 / 9, './assets/grid/grid-monotype-connect-pro.mp4'],
+  ['./assets/grid/grid-monotype-connect-graphic-rights.webp', 16 / 9],
+  ['./assets/grid/grid-creative-characters-title.webp', 1, './assets/grid/grid-creative-characters-opener.mp4'],
 
-  ['./shared/assets/selected-work/accessibility-webinar.webp', 1],
-  ['./shared/assets/video/creative-characters-ximena-collage.jpg', 1, './shared/assets/video/creative-characters-ximena-collage.mp4'],
-  ['./shared/assets/home-grid/calling-all-type-billboard.webp', 1.8],
-  ['./shared/assets/home-grid/monotype-saas/font-licensing.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/font-licensing.mp4'],
-  ['./shared/assets/video/what-the-fonts/see-the-matches.webp', 1],
-  ['./shared/assets/home-grid/monotype-more-choice.webp', 16 / 9],
-  ['./shared/assets/video/what-the-fonts/upload-a-photo.webp', 1],
+  ['./assets/grid/grid-accessibility-webinar.webp', 1],
+  ['./assets/grid/grid-creative-characters-ximena-collage.webp', 1, './assets/grid/grid-creative-characters-ximena-collage.mp4'],
+  ['./assets/grid/grid-calling-all-type-billboard.webp', 1.8],
+  ['./assets/grid/grid-font-licensing.webp', 16 / 9, './assets/grid/grid-font-licensing.mp4'],
+  ['./assets/grid/grid-see-the-matches.webp', 1],
+  ['./assets/grid/grid-monotype-more-choice.webp', 16 / 9],
+  ['./assets/grid/grid-upload-a-photo.webp', 1],
 
-  ['./assets/grid/monotype-exhibition-stand.jpg', 3 / 4],
-  ['./assets/grid/monotype-welcome-booth.jpg', 3 / 4],
-  ['./assets/grid/monotype-tech-talks.jpg', 1280 / 855],
+  ['./assets/grid/grid-monotype-exhibition-stand.webp', 3 / 4],
+  ['./assets/grid/grid-monotype-welcome-booth.webp', 3 / 4],
+  ['./assets/grid/grid-monotype-tech-talks.webp', 1280 / 855],
   null,
-  ['./assets/grid/barcelona-design-week-print.jpg', 1280 / 851],
-  ['./assets/grid/monotype-event-display.jpg', 4 / 3],
+  ['./assets/grid/grid-barcelona-design-week-print.webp', 1280 / 851],
+  ['./assets/grid/grid-monotype-event-display.webp', 4 / 3],
   null,
 
-  ['./shared/assets/selected-work/gotham-poster-wall.webp', 1.778],
-  ['./shared/assets/selected-work/french-market-ad.webp', 1],
-  ['./shared/assets/home-grid/monotype-saas/find-fonts-faster.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/find-fonts-faster.mp4'],
-  ['./shared/assets/home-grid/vextor-technical-visuals.webp', 1.8],
-  ['./shared/assets/home-grid/vextor-watch-dial.webp', 1.25],
-  ['./shared/assets/selected-work/gotham-t-shirt.webp', 1.778],
-  ['./shared/assets/video/monotype-motion/word-reveal.jpg', 1, './shared/assets/video/monotype-motion/word-reveal.mp4'],
+  ['./assets/grid/grid-gotham-poster-wall.webp', 1.778],
+  ['./assets/grid/grid-french-market-ad.webp', 1],
+  ['./assets/grid/grid-find-fonts-faster.webp', 16 / 9, './assets/grid/grid-find-fonts-faster.mp4'],
+  ['./assets/grid/grid-vextor-technical-visuals.webp', 1.8],
+  ['./assets/grid/grid-vextor-watch-dial.webp', 1.25],
+  ['./assets/grid/grid-gotham-t-shirt.webp', 1.778],
+  ['./assets/grid/grid-word-reveal.webp', 1, './assets/grid/grid-word-reveal.mp4'],
 
   null,
-  ['./shared/assets/home-grid/monotype-collaborate-deliver.webp', 16 / 9],
-  ['./shared/assets/home-grid/winter-cabin-motion.webp', 1, './shared/assets/home-grid/winter-cabin-motion.mp4'],
-  ['./shared/assets/home-grid/monotype-saas/monotype-design-teams.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/monotype-design-teams.mp4'],
-  ['./shared/assets/home-grid/monotype-saas/font-pairing-square.webp', 1, './shared/assets/home-grid/monotype-saas/font-pairing-square.mp4'],
-  ['./shared/assets/home-grid/idea-improvisation-theatre.webp', 1.8],
-  ['./shared/assets/home-grid/monotype-saas/monotype-enterprise-connector.webp', 2, './shared/assets/home-grid/monotype-saas/monotype-enterprise-connector.mp4'],
+  ['./assets/grid/grid-monotype-collaborate-deliver.webp', 16 / 9],
+  ['./assets/grid/grid-winter-cabin-motion.webp', 1, './assets/grid/grid-winter-cabin-motion.mp4'],
+  ['./assets/grid/grid-monotype-design-teams.webp', 16 / 9, './assets/grid/grid-monotype-design-teams.mp4'],
+  ['./assets/grid/grid-font-pairing-square.webp', 1, './assets/grid/grid-font-pairing-square.mp4'],
+  ['./assets/grid/grid-idea-improvisation-theatre.webp', 1.8],
+  ['./assets/grid/grid-monotype-enterprise-connector.webp', 2, './assets/grid/grid-monotype-enterprise-connector.mp4'],
 
-  ['./shared/assets/selected-work/graffica-type.webp', 0.754],
-  ['./shared/assets/selected-work/gotham-street-signs.webp', 1.778],
-  ['./shared/assets/selected-work/webinar-banner.webp', 1.8],
-  ['./shared/assets/selected-work/gotham-at-night.webp', 1.8],
-  ['./shared/assets/home-grid/tall-small-type-posters.webp', 1.8],
-  ['./shared/assets/home-grid/ad-post-07.webp', 1],
-  ['./shared/assets/home-grid/monotype-saas/font-pairing-wide.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/font-pairing-wide.mp4'],
+  ['./assets/grid/grid-graffica-type.webp', 0.754],
+  ['./assets/grid/grid-gotham-street-signs.webp', 1.778],
+  ['./assets/grid/grid-webinar-banner.webp', 1.8],
+  ['./assets/grid/grid-gotham-at-night.webp', 1.8],
+  ['./assets/grid/grid-tall-small-type-posters.webp', 1.8],
+  ['./assets/grid/grid-ad-post-07.webp', 1],
+  ['./assets/grid/grid-font-pairing-wide.webp', 16 / 9, './assets/grid/grid-font-pairing-wide.mp4'],
 
-  ['./shared/assets/video/monotype-motion/artwork.jpg', 16 / 9, './shared/assets/video/monotype-motion/artwork.mp4'],
-  ['./shared/assets/home-grid/ad-post-11.webp', 1],
-  ['./shared/assets/home-grid/monotype-saas/type-potential.webp', 16 / 9, './shared/assets/home-grid/monotype-saas/type-potential.mp4'],
-  ['./shared/assets/home-grid/monotype-blue-cap.webp', 1.8],
-  ['./shared/assets/home-grid/vextor-watch-movement.webp', 1.25],
-  ['./shared/assets/home-grid/idea-my-colorful-world.webp', 1.8],
-  ['./shared/assets/home-grid/font-family-notebook.webp', 1.8],
+  ['./assets/grid/grid-artwork.webp', 16 / 9, './assets/grid/grid-artwork.mp4'],
+  ['./assets/grid/grid-ad-post-11.webp', 1],
+  ['./assets/grid/grid-type-potential.webp', 16 / 9, './assets/grid/grid-type-potential.mp4'],
+  ['./assets/grid/grid-monotype-blue-cap.webp', 1.8],
+  ['./assets/grid/grid-vextor-watch-movement.webp', 1.25],
+  ['./assets/grid/grid-idea-my-colorful-world.webp', 1.8],
+  ['./assets/grid/grid-font-family-notebook.webp', 1.8],
 
-  ['./shared/assets/home-grid/monotype-graphic-rights-keychain.webp', 16 / 9],
-  ['./shared/assets/home-grid/helvet-display.webp', 1.333],
-  ['./shared/assets/selected-work/static-graphic-rights/type-collection-hero.webp', 16 / 9],
+  ['./assets/grid/grid-monotype-graphic-rights-keychain.webp', 16 / 9],
+  ['./assets/grid/grid-helvet-display.webp', 1.333],
+  ['./assets/grid/grid-type-collection-hero.webp', 16 / 9],
   null,
-  ['./shared/assets/home-grid/object-brand-board.webp', 1.5],
-  ['./shared/assets/home-grid/playhaus-hero.webp', 16 / 9],
-  ['./shared/assets/home-grid/monotype-fonts-smartwatch.webp', 16 / 9],
+  ['./assets/grid/grid-object-brand-board.webp', 1.5],
+  ['./assets/grid/grid-playhaus-hero.webp', 16 / 9],
+  ['./assets/grid/grid-monotype-fonts-smartwatch.webp', 16 / 9],
 
-  ['./shared/assets/home-grid/playhaus-2.webp', 0.645],
-  ['./shared/assets/home-grid/vextor-watch-lifestyle.webp', 1.25],
-  ['./shared/assets/selected-work/static-graphic-rights/first-draft.png', 16 / 9],
-  ['./shared/assets/home-grid/vextor-watch-strap.webp', 1.5],
-  ['./shared/assets/home-grid/open-house-flyer-03.webp', 1],
-  ['./shared/assets/selected-work/after-school/flyer-covers/storytellers-huddle.webp', 1],
-  ['./shared/assets/home-grid/ad-post-06-copy-5.webp', 1],
+  ['./assets/grid/grid-playhaus-2.webp', 0.645],
+  ['./assets/grid/grid-vextor-watch-lifestyle.webp', 1.25],
+  ['./assets/grid/grid-first-draft.webp', 16 / 9],
+  ['./assets/grid/grid-vextor-watch-strap.webp', 1.5],
+  ['./assets/grid/grid-open-house-flyer-03.webp', 1],
+  ['./assets/grid/grid-storytellers-huddle.webp', 1],
+  ['./assets/grid/grid-ad-post-06-copy-5.webp', 1],
 
-  ['./shared/assets/home-grid/vextor-box-and-watch.webp', 1.25],
-  ['./shared/assets/home-grid/vextor-identity.webp', 1.5],
-  ['./shared/assets/home-grid/gotham-04-02.webp', 0.8],
-  ['./shared/assets/home-grid/ad-post-12.webp', 1],
-  ['./shared/assets/home-grid/vextor-campaign-board.webp', 1.5],
+  ['./assets/grid/grid-vextor-box-and-watch.webp', 1.25],
+  ['./assets/grid/grid-vextor-identity.webp', 1.5],
+  ['./assets/grid/grid-gotham-04-02.webp', 0.8],
+  ['./assets/grid/grid-ad-post-12.webp', 1],
+  ['./assets/grid/grid-vextor-campaign-board.webp', 1.5],
 ];
 let seed = 17;
 const rand = () => {
@@ -165,7 +165,6 @@ let gridReadyForVideo = false;
 let gridRevealing = false;
 let driftFrame = 0;
 let pendingClipStart = 0;
-const maxPlayingClips = 1;
 
 function requestDrift() {
   if (!driftFrame && gridVisible && !gridRevealing && !paused && allowMotion.matches) {
@@ -186,21 +185,25 @@ function drift(now) {
 
 function syncGridClips() {
   clearTimeout(pendingClipStart);
-  const canPlay = gridReadyForVideo && !gridRevealing && !document.hidden && !paused &&
-    allowMotion.matches;
-  const playing = canPlay ? [...visibleGridClips].slice(0, maxPlayingClips) : [];
+  const selected = gridReadyForVideo && !gridRevealing && allowMotion.matches
+    ? visibleGridClips.values().next().value
+    : null;
   for (const clip of gridClips) {
-    if (!playing.includes(clip) && !clip.paused) clip.pause();
+    if (clip === selected || !clip.hasAttribute('src')) continue;
+    clip.classList.remove('has-playing-video');
+    clip.removeAttribute('src');
+    clip.load();
   }
-  const clipsToStart = playing.filter(clip => clip.paused);
-  if (!clipsToStart.length) return;
+
+  if (!selected?.paused || paused || document.hidden) {
+    if (selected && (paused || document.hidden)) selected.pause();
+    return;
+  }
 
   // Let scrolling settle before fetching newly visible video.
   pendingClipStart = setTimeout(() => {
-    for (const clip of clipsToStart) {
-      if (!clip.hasAttribute('src')) clip.src = clip.dataset.src;
-      clip.play().catch(() => {});
-    }
+    if (!selected.hasAttribute('src')) selected.src = selected.dataset.src;
+    selected.play().catch(() => {});
   }, 180);
 }
 

@@ -18,13 +18,18 @@ function updateCoverPreview() {
   if (nextPreview === previewCard) return;
 
   previewCard?.classList.remove('is-previewing');
-  previewCard?.querySelector('video')?.pause();
+  const previousVideo = previewCard?.querySelector('video[src]');
+  if (previousVideo) {
+    previousVideo.classList.remove('is-playing');
+    previousVideo.removeAttribute('src');
+    previousVideo.load();
+  }
   previewCard = nextPreview;
   previewCard?.classList.add('is-previewing');
 
   const video = previewCard?.querySelector('video');
   if (!video) return;
-  if (video.currentTime) video.currentTime = 0;
+  video.src = video.dataset.src;
   video.play().catch(() => {});
 }
 
